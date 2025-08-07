@@ -1,0 +1,126 @@
+/* Reset and box model */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f2f6fc;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Layout containers */
+header, main, footer {
+  max-width: 900px;
+  margin: 0 auto 30px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Header styling */
+header h1 {
+  font-size: 2.2rem;
+  color: #004080;
+  margin-bottom: 10px;
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 25px;
+  background: #004080;
+  padding: 12px;
+  border-radius: 6px;
+  margin: 0 auto 30px auto;
+  max-width: 900px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+/* Section styling */
+main section {
+  margin-bottom: 30px;
+}
+
+main h2 {
+  color: #004080;
+  margin-bottom: 15px;
+}
+
+ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+/* Contact form */
+form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+input, textarea {
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #004080;
+  outline: none;
+}
+
+/* Submit button */
+button[type="submit"] {
+  width: fit-content;
+  padding: 12px 24px;
+  background-color: #004080;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #002f5f;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
